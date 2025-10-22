@@ -1,0 +1,101 @@
+#contenedor{    
+    position:absolute;
+    font-family: "Story Script", sans-serif;
+}
+#navegador{
+
+    background-color: rgb(127, 225, 233);
+    border:none;
+    font-family: "Story Script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;
+     position: sticky;
+    top:0;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    margin:20px;
+    color: white;
+}
+
+.menu li{
+    padding:10px  
+}
+.menu li a{
+    text-decoration: none;
+    padding:10px;
+    color:white
+}
+
+#navegador h1 a{
+color:rgb(252, 214, 220)
+}
+
+
+h1{
+    font-size: 55px;
+    padding:20px;
+    color: white;
+    text-align: center;
+}
+
+h2{
+    font-size: 30px;
+    margin: 20px;
+    text-align: left;
+}
+
+
+   
+
+
+.yt {
+    width: 100%;
+    padding-bottom: 56.25%; 
+    overflow: hidden;
+display: block;
+    display: flex;
+    margin: auto;
+    padding: auto;
+    justify-content: center;
+    place-items: center; 
+    text-align: center;
+    align-items: center;
+}
+
+.yt iframe {
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    display: block;
+       display: flex;
+    margin: auto;
+    padding: auto;
+    justify-content: center;
+    place-items: center; 
+    align-items: center;
+    text-align: center,
+
+}
+
+/*Intenté hacer que los videos se alinearan al centro pero no pude :( 
+/*Ah, y no tengo idea por qué los links a las redes sociales no aparecen*/
+
+
+
+
+.social{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+}
+.social li a{
+    padding: 10px;
+}
+.social li a:hover{
+    opacity: 0.2;
+}
